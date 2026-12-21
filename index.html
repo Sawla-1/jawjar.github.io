@@ -1,58 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <title>My First Project</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sah Doh | My First Project</title>
     <link rel="stylesheet" href="index.css">
 </head>
 <body>
-    <ul class="nav-bar">
-        <li> <a href="#home">home</a></li>
-        <li> <a href="#about-me">about me</a></li>
-        <li> <a href="#projects">projects</a></li>
-        <li> <a href="#contacts">contacts</a></li>
-    </ul>
-    <div class="contact">
-        <div id="home">
-            <h1>Welcome</h1>
-            <p>Thanks you for visting. Please enjoy exploring my website.</p>
+    <header class="top">
+        <div class="top-inner">
+            <a class="brand" href="#home" aria-label="Sah Doh, back to top"><span>SD</span><i class="cursor"></i></a>
+            <button id="menuBtn" class="menu-btn" aria-label="Open menu">Menu</button>
+            <nav id="nav" class="nav-bar">
+                <a href="#about-me">about</a>
+                <a href="#skills">skills</a>
+                <a href="#projects">projects</a>
+                <a href="#contacts">contact</a>
+            </nav>
         </div>
-    
-        <div id="about-me">
-            <h1>about me</h1>
-            <div class="about-me-content">
-                <img class="my-image" src="img/Jaw_Jar.JPG" alt="me">
-                <div class="about-me-box">
-                    <ul>
-                        <li>Name: Saw Sah Doh</li>
-                        <li>Occupation: Web developer</li>
-                        <li>Hobbies: building web pages</li>
-                        <li><a href="https://sawla-1.github.io/JawJarCvform/">More details about me</a></li>
-                    </ul>
+    </header>
 
+    <main>
+        <!-- 1. INTRO -->
+        <section id="home" class="hero">
+            <div class="hero-text">
+                <p class="eyebrow">Web developer</p>
+                <h1>Hi, I'm <span>Sah Doh</span></h1>
+                <p class="lead">I build simple web pages with HTML, CSS and a little JavaScript.</p>
+                <ul class="chips">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                </ul>
+                <div class="actions">
+                    <a class="btn" href="#projects">See my projects</a>
+                    <a class="btn outline" href="https://github.com/Sawla-1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a>
                 </div>
             </div>
-        </div>
-    </div>
-    <div id="projects">
-        <h1> projects</h1>
-        <div class="my-projects">
-            <div class="project">
-                <img src="img/my-project1.png" alt="my-project">
-                
+            <div class="hero-art">
+                <img class="hero-photo" src="img/Jaw_Jar.JPG" alt="Sah Doh">
             </div>
-            <div class="project">
-                <img src="img/my-project2.png" alt="my-project">
+        </section>
 
-            </div>
-        </div >
-
-    </div> 
-    <div id="contacts">
-        <h1> Contacts</h1>
-        <div class="my-contacts">
-            <ul>
-                <li>Phone number - 0935060198</li>
-                <li>Email - ncboyboyboy@gmail.com</li>
+        <!-- 2. ABOUT -->
+        <section id="about-me">
+            <h2>about</h2>
+            <p class="about-text">I learn by making small projects. I share my work on GitHub, so you can see how I grow.</p>
+            <ul class="facts">
+                    <li>
+                        <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></span>
+                        <div><small>Hobbies</small><strong>Building web pages</strong></div>
+                    </li>
+                    <li>
+                        <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 5c-1.11-.35-2.33-.5-3.5-.5-1.95 0-4.05.4-5.5 1.5-1.45-1.1-3.55-1.5-5.5-1.5S2.45 4.9 1 6v14.65c0 .25.25.5.5.5.1 0 .15-.05.25-.05C3.1 20.45 5.05 20 6.5 20c1.95 0 4.05.4 5.5 1.5 1.35-.85 3.8-1.5 5.5-1.5 1.65 0 3.35.3 4.75 1.05.1.05.15.05.25.05.25 0 .5-.25.5-.5V6c-.6-.45-1.25-.75-2-1zm0 13.5c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5V8c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5v11.5z"/></svg></span>
+                        <div><small>Learning</small><strong>HTML, CSS, JavaScript</strong></div>
+                    </li>
+                    <li>
+                        <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.4 6L14 4H5v17h2v-7h5.6l.4 2h7V6z"/></svg></span>
+                        <div><small>Goal</small><strong>More projects on GitHub</strong></div>
+                    </li>
             </ul>
-        </div >
-    </div>
+        </section>
 
+        <!-- 3. EXPERIENCES / SKILLS -->
+        <section id="skills">
+            <h2>skills</h2>
+            <div class="skill-grid">
+                <div class="skill">
+                    <svg viewBox="0 0 72 72" role="img" aria-label="HTML icon"><rect width="72" height="72" rx="16" fill="#e34f26"/><g fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><polyline points="26,22 12,36 26,50"/><polyline points="46,22 60,36 46,50"/><line x1="40" y1="18" x2="32" y2="54"/></g></svg>
+                    <p>HTML</p>
+                </div>
+                <div class="skill">
+                    <svg viewBox="0 0 72 72" role="img" aria-label="CSS icon"><rect width="72" height="72" rx="16" fill="#1572b6"/><text x="36" y="48" text-anchor="middle" font-family="Courier New, monospace" font-weight="700" font-size="36" fill="#fff">{}</text></svg>
+                    <p>CSS</p>
+                </div>
+                <div class="skill">
+                    <svg viewBox="0 0 72 72" role="img" aria-label="JavaScript icon"><rect width="72" height="72" rx="16" fill="#f7df1e"/><text x="36" y="49" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="34" fill="#323330">JS</text></svg>
+                    <p>JavaScript</p>
+                </div>
+                <div class="skill">
+                    <svg viewBox="0 0 72 72" role="img" aria-label="Git and GitHub icon"><rect width="72" height="72" rx="16" fill="#f05032"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><line x1="24" y1="22" x2="24" y2="50"/><path d="M24 44 C24 34 34 34 46 34"/></g><g fill="#fff"><circle cx="24" cy="20" r="7"/><circle cx="24" cy="52" r="7"/><circle cx="48" cy="34" r="7"/></g></svg>
+                    <p>Git and GitHub</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. PROJECTS -->
+        <section id="projects">
+            <h2>projects</h2>
+            <div class="two">
+                <article class="card project">
+                    <div class="shot">
+                        <div class="browser">
+                            <div class="bar" aria-hidden="true">
+                                <span><svg viewBox="0 0 10 10"><path d="M1 5h8"/></svg></span>
+                                <span><svg viewBox="0 0 10 10"><rect x="1.5" y="1.5" width="7" height="7"/></svg></span>
+                                <span><svg viewBox="0 0 10 10"><path d="M1 1l8 8M9 1l-8 8"/></svg></span>
+                            </div>
+                            <div class="view"><img src="img/my-project1.png" alt="Project 1: a form page called Your Informations"></div>
+                        </div>
+                    </div>
+                    <div class="title-row">
+                        <h3>Project 1: Form page</h3>
+                        <ul class="chips">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                        </ul>
+                    </div>
+                    <p class="desc">A form with name, email, age and hobbies.</p>
+                    <div class="actions">
+                        <a class="btn small" href="https://sawla-1.github.io/user-form/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>View website</a>
+                        <a class="btn small outline" href="https://github.com/Sawla-1/user-form" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>Source code</a>
+                    </div>
+                </article>
+                <article class="card project">
+                    <div class="shot">
+                        <div class="browser">
+                            <div class="bar" aria-hidden="true">
+                                <span><svg viewBox="0 0 10 10"><path d="M1 5h8"/></svg></span>
+                                <span><svg viewBox="0 0 10 10"><rect x="1.5" y="1.5" width="7" height="7"/></svg></span>
+                                <span><svg viewBox="0 0 10 10"><path d="M1 1l8 8M9 1l-8 8"/></svg></span>
+                            </div>
+                            <div class="view"><img src="img/my-project2.png" alt="Project 2: the summary and education parts of an online CV page"></div>
+                        </div>
+                    </div>
+                    <div class="title-row">
+                        <h3>Project 2: CV page</h3>
+                        <ul class="chips">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                        </ul>
+                    </div>
+                    <p class="desc">An online CV with education, work and skills.</p>
+                    <div class="actions">
+                        <a class="btn small" href="https://sawla-1.github.io/JawJarCvform/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>View website</a>
+                        <a class="btn small outline" href="https://github.com/Sawla-1/JawJarCvform" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>Source code</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 5. CONTACT -->
+        <section id="contacts">
+            <h2>contact</h2>
+            <div>
+                <ul class="contact-list">
+                    <li>
+                        <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></span>
+                        <div><small>Phone number</small><a href="tel:0935060198">0935060198</a></div>
+                    </li>
+                    <li>
+                        <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></span>
+                        <div><small>Email</small><a href="mailto:ncboyboyboy@gmail.com">ncboyboyboy@gmail.com</a></div>
+                    </li>
+                    <li>
+                        <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></span>
+                        <div><small>GitHub</small><a href="https://github.com/Sawla-1">Sawla-1</a></div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>&copy; 2026 Sah Doh</footer>
+
+    <script src="script.js"></script>
 </body>
+</html>
